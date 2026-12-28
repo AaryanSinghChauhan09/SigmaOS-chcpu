@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-chcpu"
+version = "0.1.0"
+description = "chcpu — configure CPUs in a multi-processor system (util-linux port)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-chcpu"
+
+[contract]
+provides = ["sigmaos-chcpu"]
+depends_on = []
+
+[maturity]
+level = "stable"
+tested = true
