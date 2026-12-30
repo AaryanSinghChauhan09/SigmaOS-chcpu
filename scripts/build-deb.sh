@@ -80,9 +80,10 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: sigmaos-chcpu configures CPU hardware: enable or disable individual
- CPUs and query CPU information. Faithful port of util-linux chcpu(8)
- semantics including sysfs CPU online/offline control.
+Description: Configure and query CPU hardware state
+ sigmaos-chcpu is a faithful port of util-linux chcpu(8): enable or
+ disable individual CPUs via sysfs online/offline control and
+ query CPU information.
 EOF
 
 mkdir -p "$OUT"
