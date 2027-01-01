@@ -12,3 +12,13 @@
 - Known limits: `cpu_enable`/`cpu_configure` write paths are
   EPERM-gated for non-root (verified up to the syscall boundary);
   `onlinecpus` is never populated, matching upstream dead checks.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `stable`
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
