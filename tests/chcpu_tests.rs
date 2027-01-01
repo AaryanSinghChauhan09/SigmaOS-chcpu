@@ -28,6 +28,9 @@ fn help_and_version() {
     for a in ["--help", "-h", "--version", "-V"] {
         let o = bin().arg(a).output().unwrap();
         assert_eq!(o.status.code(), Some(0), "{a}");
+        if matches!(a, "--version" | "-V") {
+            assert!(String::from_utf8_lossy(&o.stdout).contains("SigmaOS"));
+        }
     }
 }
 

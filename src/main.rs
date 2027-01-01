@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! `chcpu` — configure CPUs in a multi-processor system.
-//!
-//! Faithful port of util-linux 2.41.3 `sys-utils/chcpu.c`.
 
 #![forbid(unsafe_code)]
+#![deny(clippy::all)]
 
 use sigmaos_chcpu as cc;
 use std::env;
@@ -23,7 +22,7 @@ fn prog() -> &'static [u8] {
 
 const USAGE_SUFFIX: &str = " [options]\n\nConfigure CPUs in a multi-processor system.\n\nOptions:\n -e, --enable <cpu-list>       enable cpus\n -d, --disable <cpu-list>      disable cpus\n -c, --configure <cpu-list>    configure cpus\n -g, --deconfigure <cpu-list>  deconfigure cpus\n -p, --dispatch <mode>         set dispatching mode\n -r, --rescan                  trigger rescan of cpus\n -h, --help                    display this help\n -V, --version                 display version\n\nFor more details see chcpu(8).\n";
 
-const VERSION: &str = "chcpu from util-linux 2.41.3\n";
+const VERSION: &str = concat!("chcpu (SigmaOS) ", env!("CARGO_PKG_VERSION"), "\n");
 
 fn usage() -> ! {
     let mut b = Vec::new();
