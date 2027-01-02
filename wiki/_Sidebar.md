@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [chcpu_Wiki](chcpu_Wiki.md) — SigmaOS-chcpu Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-chcpu — Development Plan
 
 ## Fleet
 
